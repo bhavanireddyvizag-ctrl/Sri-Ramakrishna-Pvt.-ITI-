@@ -1,8 +1,4 @@
-/*!
- * https://github.com/umarwebdeveloper/jquery-css-skills-bar
- * Author: @umarwebdeveloper
- * Licensed under the MIT license
- */
+
  
 (function ( $ ) {
  
@@ -16,9 +12,7 @@
 			decimals: 0,		  // the number of decimal places to show
 			onUpdate: null,	  // callback method for every time the element is updated,
 			onComplete: null,	  // callback method for when the element finishes updating
-			/*onComplete: function(from) {
-                console.debug(this);
-            }*/
+			
 			classes:{
 				skillBarBar : '.skillbar-bar',
 				skillBarPercent : '.skill-bar-percent',
